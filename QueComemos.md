@@ -1,10 +1,10 @@
+
+Propuesta de página de reseña de usuarios para restaurantes y servicios gastronómicos, en donde se mostrarán diversos sitios culinarios ofreciendo platillos los cuales serán separados y clasificados en la página a través de opciones como platos provinciales, nacionales e internacionales, para abarcar y ofrecer la mayor cantidad de posibilidades a los usuarios de la página, que puedan valorar los servicios y recomendarlo a sus amigos.
+
+-----------------------------------------------------------------------
 Tecnicatura superior en Desarrollo Web y Aplicaciones Digitales
 ***
 Proyecto Integrador del Módulo Full Stack
------------------------------------------------------------------------
-
-Atention!
-At the moment we are defining our project, soon we will publish news...
 -----------------------------------------------------------------------
 
 Our work team:
