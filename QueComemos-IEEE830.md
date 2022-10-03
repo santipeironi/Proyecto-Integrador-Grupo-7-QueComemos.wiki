@@ -1,28 +1,29 @@
 Adjunto los documentos IEEE830 de nuestro proyecto en formato .docx y .pdf
-[QueComemos IEEE830.docx](https://github.com/santipeironi/Proyecto-Integrador-Grupo-7-QueComemos/files/9694552/QueComemos.IEEE830.docx)
+[QueComemos IEEE830.docx](https://github.com/santipeironi/Proyecto-Integrador-Grupo-7-QueComemos/files/9694552/QueComemos.IEEE830.docx) - 
 [QueComemos IEEE830.pdf](https://github.com/santipeironi/Proyecto-Integrador-Grupo-7-QueComemos/files/9694553/QueComemos.IEEE830.pdf)
 También dejo el texto completo debajo.
 
 Índice
-1. Introducción
-1.1. Propósito . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1.2. Ámbito del Sistema . . . . . . . . . . . . . . . . . . . . . . . . 
-1.3. Definiciones, Acrónimos y Abreviaturas . . . . . . . . . . . . . 
-1.4. Referencias . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
-1.5. Visión General del Documento . . . . . . . . . . . . . . . . . . 
-2. Descripción General 
-2.1. Perspectiva del Producto . . . . . . . . . . . . . . . . . . . . . 
-2.2. Funciones del Producto . . . . . . . . . . . . . . . . . . . . . . 
-2.3. Características de los Usuarios . . . . . . . . . . . . . . . . . . 
-2.4. Restricciones . . . . . . . . . . . . . . . . . . . . . . . . . . . 
-2.5. Suposiciones y Dependencias . . . . . . . . . . . . . . . . . . . 
-2.6. Requisitos Futuros . . . . . . . . . . . . . . . . . . . . . . . .
-3. Requisitos Específicos 
-3.1. Interfaces Externas . . . . . . . . . . . . . . . . . . . . . . . .
-3.2. Funciones . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
-3.3. Atributos del Sistema . . . . . . . . . . . . . . . . . . . . . . . 
+1. Introducción     
+ 1.1. Propósito . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    
+1.2. Ámbito del Sistema . . . . . . . . . . . . . . . . . . . . . . . .      
+1.3. Definiciones, Acrónimos y Abreviaturas . . . . . . . . . . . . .      
+1.4. Referencias . . . . . . . . . . . . . . . . . . . . . . . . . . . .      
+1.5. Visión General del Documento . . . . . . . . . . . . . . . . . .     
+2. Descripción General     
+2.1. Perspectiva del Producto . . . . . . . . . . . . . . . . . . . . .     
+2.2. Funciones del Producto . . . . . . . . . . . . . . . . . . . . . .     
+2.3. Características de los Usuarios . . . . . . . . . . . . . . . . . .     
+2.4. Restricciones . . . . . . . . . . . . . . . . . . . . . . . . . . .     
+2.5. Suposiciones y Dependencias . . . . . . . . . . . . . . . . . . .         
+2.6. Requisitos Futuros . . . . . . . . . . . . . . . . . . . . . . . .        
+3. Requisitos Específicos     
+3.1. Interfaces Externas . . . . . . . . . . . . . . . . . . . . . . . .    
+3.2. Funciones . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    
+3.3. Atributos del Sistema . . . . . . . . . . . . . . . . . . . . . . .     
 
-1. Introducción
+
+1 Introducción
 Este proyecto corresponde a la asignatura Programador FullStack del ISPC en el marco de la carrera TSEDWYAD.
 Se contemplarán temas de creación de páginas web que puedan suplir las necesidades y requerimientos de los clientes, en el contexto de un sitio de consejería y recomendación de comida.
 También se mostrarán algunas de las tareas necesarias para llegar a completar el sitio web e historias de usuario que ayudarán a crear las funciones que darán valor a nuestro proyecto.
