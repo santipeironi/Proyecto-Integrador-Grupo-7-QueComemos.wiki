@@ -1,8 +1,3 @@
-Adjunto los documentos IEEE830 de nuestro proyecto en formato .docx y .pdf
-[QueComemos IEEE830.docx](https://github.com/santipeironi/Proyecto-Integrador-Grupo-7-QueComemos/files/9694552/QueComemos.IEEE830.docx) - 
-[QueComemos IEEE830.pdf](https://github.com/santipeironi/Proyecto-Integrador-Grupo-7-QueComemos/files/9694553/QueComemos.IEEE830.pdf)
-También dejo el texto completo debajo.
-
 Índice
 1. Introducción     
  1.1. Propósito . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    
