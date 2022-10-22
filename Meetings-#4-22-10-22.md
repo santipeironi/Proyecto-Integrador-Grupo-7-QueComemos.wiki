@@ -2,9 +2,9 @@ Meetings #4 22 10 22
 
 Nos reunimos vía meet.google.
 
-Repasamos las tareas del sprint2.
-Asignamos las tareas a realizar para la próxima presentación.
-Revisamos los requerimientos necesarios para la presentación.
+* Repasamos las tareas del sprint2.
+* Asignamos las tareas a realizar para la próxima presentación.
+* Revisamos los requerimientos necesarios para la presentación.
 
 
 ***
