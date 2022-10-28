@@ -1,0 +1,1 @@
+En esta sección cargaremos todos los cambios referidos al sitio institucional realizado en WordPress.
