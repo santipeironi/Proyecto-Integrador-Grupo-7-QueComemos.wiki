@@ -1,4 +1,4 @@
-Que salió Bien
+[Retrospective](https://ideaboardz.com/for/Sprint2/4722863)Que salió Bien
  
 Supimos resolver con agilidad y coordinacion las tareas a relizar.
 + 0
