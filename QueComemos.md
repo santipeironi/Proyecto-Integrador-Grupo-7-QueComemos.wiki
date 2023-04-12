@@ -7,7 +7,7 @@ Tecnicatura superior en Desarrollo Web y Aplicaciones Digitales
 Proyecto Integrador del Módulo Full Stack
 -----------------------------------------------------------------------
 
-Our work team:
+Nuestro equipo de trabajo:
 1 Romero, Lucas Emanuel - 
 2 Quimey Waldemar, Teo Londero - 
 3 García Manzur, Mario - 
